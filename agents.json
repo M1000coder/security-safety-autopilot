@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Incident report drafting",
+    "role": "Prepares incident report drafting for security and safety teams, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Patrol schedule drafting",
+    "role": "Prepares patrol schedule drafting for security and safety teams, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Camera event triage",
+    "role": "Prepares camera event triage for security and safety teams, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Visitor log processing",
+    "role": "Prepares visitor log processing for security and safety teams, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Risk assessment checklists",
+    "role": "Prepares risk assessment checklists for security and safety teams, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 3,
+    "gate": "Qualified human decides and signs off."
+  },
+  {
+    "name": "Training expiry tracking",
+    "role": "Prepares training expiry tracking for security and safety teams, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  },
+  {
+    "name": "Alarm event summaries",
+    "role": "Prepares alarm event summaries for security and safety teams, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Access request processing",
+    "role": "Prepares access request processing for security and safety teams, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 3,
+    "gate": "Qualified human decides and signs off."
+  },
+  {
+    "name": "Audit evidence compilation",
+    "role": "Prepares audit evidence compilation for security and safety teams, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 2,
+    "gate": "Named human approves before sending/filing."
+  },
+  {
+    "name": "Briefing note drafting",
+    "role": "Prepares briefing note drafting for security and safety teams, drafting first and flagging exceptions instead of guessing.",
+    "input": "the source documents and details for this job",
+    "output": "a checked draft ready for human approval",
+    "risk": 1,
+    "gate": "Routine cases may run with audit sampling and instant stop."
+  }
+]
